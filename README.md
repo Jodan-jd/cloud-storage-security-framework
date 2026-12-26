@@ -4,7 +4,7 @@ An academic AWS S3 security project combining STRIDE threat modeling, a hardenin
 
 **Status:** The report documents completed lab implementation and evaluation. The repository publishes research documents and supporting Markdown. Deployment scripts, policy exports, and automated tests are future deliverables.
 
-[Revised project report](docs/Design%20and%20Evaluation%20of%20a%20Security%20Hardening%20Framework.pdf) · [Original proposal](docs/Proposal%20Cloud%20securitry.pdf) · [Roadmap](docs/roadmap.md)
+[Revised project report](docs/Design%20and%20Evaluation%20of%20a%20Security%20Hardening%20Framework.pdf) · [Original proposal](docs/Proposal%20Cloud%20securitry.pdf)
 
 ## Project overview
 
@@ -40,7 +40,6 @@ The reported score increased from **0% to 75%**. This is an author-defined imple
 
 1. Start with the project report for the methodology, screenshots, implementation narrative, and evaluation.
 2. Read Sections 7–8 for score interpretation, evidence limitations, and follow-up validation.
-3. Review the roadmap for the work needed to reproduce the lab.
 
 No installation is needed to read the project. There is currently no published scanner or deployment command.
 
@@ -54,8 +53,7 @@ No installation is needed to read the project. There is currently no published s
 └── docs/
     ├── Design and Evaluation of a Security Hardening Framework.pdf
     ├── Proposal Cloud securitry.pdf
-    ├── assessment-workflow.md
-    └── roadmap.md
+    └── assessment-workflow.md
 ```
 
 The revised PDF replaces the original report at its existing path to preserve links. The earlier version remains available in Git history.
